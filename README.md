@@ -1,0 +1,2 @@
+# batareportgenerator
+Report Generator Mock
